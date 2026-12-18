@@ -643,7 +643,7 @@ This module uses structures defined in {{!RFC5912}}.
 
 ~~~ asn.1
 EmbeddedAlternateIssuers-2026
-  { iso(1) identified-organization(3) dod(6) internet(1)
+  { identified-organization(3) dod(6) internet(1)
     security(5) mechanisms(5) pkix(7) id-mod(0)
     id-mod-embeddedAlternateIssuers-2026(TBD1) }
 
